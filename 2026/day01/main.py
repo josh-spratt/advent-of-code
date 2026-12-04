@@ -10,7 +10,9 @@ def main() -> None:
     print(f"Part 1: {top_three_ids[0][0] * top_three_ids[1][0] * top_three_ids[2][0]}")
 
     bottom_three_ids = id_counter.most_common()[:-4:-1]
-    print(f"Part 2: {bottom_three_ids[0][0] * bottom_three_ids[1][0] * bottom_three_ids[2][0]}")
+    print(
+        f"Part 2: {bottom_three_ids[0][0] * bottom_three_ids[1][0] * bottom_three_ids[2][0]}"
+    )
 
 
 if __name__ == "__main__":
